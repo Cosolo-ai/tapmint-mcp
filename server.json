@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.tapmint/tapmint",
+  "title": "TapMint — Counter Totems, Google Reviews & Shop Loyalty",
+  "description": "Custom lit counter totems, Google Maps rank, live scan pages, and digital loyalty for local shops.",
+  "websiteUrl": "https://tapmint.ai",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Cosolo-ai/tapmint-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tapmint.ai/mcp"
+    }
+  ]
+}

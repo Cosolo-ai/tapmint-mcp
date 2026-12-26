@@ -1,0 +1,10 @@
+{
+  "name": "tapmint",
+  "version": "1.0.0",
+  "description": "Preview and order custom lit counter totems, check Google Maps rank, run digital loyalty cards, and manage live TapMint shop scan pages.",
+  "mcpServers": {
+    "tapmint": {
+      "httpUrl": "https://tapmint.ai/mcp"
+    }
+  }
+}
